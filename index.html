@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VALORANT // AGENT DOSSIER — ANDREANSYAH PUTERA RAIHAN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Teko:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Hidden Offscreen YouTube BGM Audio Player (30iNYa6Wl1o) -->
+  <div id="bgm-yt-container" aria-hidden="true">
+    <div id="yt-player"></div>
+  </div>
+
+  <!-- STAGE 1: VALORANT TACTICAL LOCK-IN SCREEN -->
+  <section id="val-intro" class="intro-screen active">
+    <div class="val-grid-bg"></div>
+    <div class="val-slash-accent"></div>
+
+    <div class="intro-box">
+      <div class="val-protocol-tag">// VALORANT PROTOCOL — AGENT SELECT</div>
+      <h1 class="val-hero-name" data-text="ANDREANSYAH">ANDREANSYAH</h1>
+      <div class="val-hero-sub">ROLE: SENTINEL // NETWORK &amp; IT INFRASTRUCTURE SPECIALIST</div>
+      <div class="val-meta-strip">
+        <span>ID: 0108010294</span>
+        <span>•</span>
+        <span>SECTOR: SMKN 1 BLITAR (XI TKJ)</span>
+        <span>•</span>
+        <span>STATUS: READY TO LOCK IN</span>
+      </div>
+      <button id="btn-lock-in" class="val-lock-btn">
+        <span>LOCK IN AGENT</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- STAGE 2: MAIN AGENT DOSSIER HUD -->
+  <main id="agent-hud" class="hud-wrapper">
+    <div class="val-grid-bg subtle"></div>
+
+    <!-- Top Tactical Navbar -->
+    <header class="val-topbar">
+      <div class="val-brand">
+        <div class="val-logo-box">V</div>
+        <div>
+          <div class="val-title">VALORANT PROTOCOL // AGENT 28</div>
+          <div class="val-sub">CODENAME: ANDREANSYAH &nbsp;|&nbsp; UID: 0108010294</div>
+        </div>
+      </div>
+
+      <!-- 4 Core Tabs: Data Diri, Personal Branding, Keahlian, Kontak -->
+      <nav class="val-tabs" aria-label="Agent Menu">
+        <button class="val-tab active" data-target="tab-biodata">01 // DATA DIRI</button>
+        <button class="val-tab" data-target="tab-branding">02 // PERSONAL BRANDING</button>
+        <button class="val-tab" data-target="tab-skills">03 // KEAHLIAN</button>
+        <button class="val-tab" data-target="tab-contact">04 // KONTAK</button>
+      </nav>
+
+      <div class="val-controls">
+        <button id="btn-bgm-toggle" class="val-mini-btn">BGM: ON</button>
+        <button id="btn-replay-lock" class="val-mini-btn" title="Ulangi Agent Select">↺</button>
+      </div>
+    </header>
+
+    <!-- Main Tactical Grid -->
+    <div class="val-stage">
+      <!-- Left Column: Agent Card -->
+      <aside class="val-agent-card">
+        <div class="card-top-bar">
+          <span class="role-badge">🛡 SENTINEL // TKJ</span>
+          <span class="tier-badge">RANK: XI</span>
+        </div>
+
+        <div class="agent-photo-frame">
+          <div class="corner-tl"></div>
+          <div class="corner-br"></div>
+          <img src="assets/foto-andreansyah.jpg" alt="Foto Profil Andreansyah Putera Raihan" class="agent-photo" />
+          <div class="agent-watermark">ANDREANSYAH</div>
+        </div>
+
+        <h2 class="agent-name">ANDREANSYAH PUTERA RAIHAN</h2>
+        <p class="agent-tagline">NETWORK &amp; IT ENTHUSIAST</p>
+
+        <div class="agent-specs">
+          <div class="spec-row">
+            <span>ORIGIN</span>
+            <strong>BLITAR, ID</strong>
+          </div>
+          <div class="spec-row">
+            <span>UNIT</span>
+            <strong>SMKN 1 BLITAR</strong>
+          </div>
+          <div class="spec-row">
+            <span>CLEARANCE</span>
+            <strong>KKNI LV. II</strong>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Right Column: Tactical Data Panels -->
+      <section class="val-detail-panel">
+        <!-- 01. DATA DIRI -->
+        <div id="tab-biodata" class="val-panel active">
+          <div class="panel-head">
+            <span class="panel-code">// SECTION 01 — AGENT DOSSIER</span>
+            <h3>DATA DIRI &amp; IDENTITAS</h3>
+          </div>
+
+          <div class="val-data-grid">
+            <div class="val-tile">
+              <span class="tile-k">NAMA LENGKAP</span>
+              <strong class="tile-v">Andreansyah Putera Raihan</strong>
+            </div>
+            <div class="val-tile">
+              <span class="tile-k">TEMPAT, TANGGAL LAHIR</span>
+              <strong class="tile-v">Blitar, 27-03-2010</strong>
+            </div>
+            <div class="val-tile">
+              <span class="tile-k">NISN / AGENT ID</span>
+              <strong class="tile-v">0108010294</strong>
+            </div>
+            <div class="val-tile">
+              <span class="tile-k">KELAS &amp; INSTANSI</span>
+              <strong class="tile-v">Kelas 11 TKJ — SMKN 1 Blitar</strong>
+            </div>
+            <div class="val-tile">
+              <span class="tile-k">DOMISILI</span>
+              <strong class="tile-v">Blitar, Jawa Timur, Indonesia</strong>
+            </div>
+            <div class="val-tile">
+              <span class="tile-k">HOBI &amp; MINAT</span>
+              <strong class="tile-v">Bermain Game &amp; Mendengarkan Musik</strong>
+            </div>
+          </div>
+
+          <div class="val-readiness-box">
+            <div class="readiness-row">
+              <span>COMPETENCY READINESS // KKNI LEVEL II TKJ</span>
+              <span class="red-accent">KOMPETEN // 100%</span>
+            </div>
+            <div class="readiness-track">
+              <div class="readiness-fill" style="width: 90%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 02. PERSONAL BRANDING -->
+        <div id="tab-branding" class="val-panel">
+          <div class="panel-head">
+            <span class="panel-code">// SECTION 02 — BIOGRAPHY &amp; POSITIONING</span>
+            <h3>PERSONAL BRANDING</h3>
+          </div>
+
+          <div class="val-quote-box">
+            <p>
+              “Siswa Teknik Komputer dan Jaringan yang berfokus mengamankan dan membangun infrastruktur jaringan yang stabil, efisien, dan terukur—memadukan ketelitian konfigurasi perangkat keras dengan pengembangan web modern.”
+            </p>
+          </div>
+
+          <div class="val-pillars">
+            <div class="val-pillar">
+              <div class="p-num">01</div>
+              <h4>INFRASTRUKTUR JARINGAN PRESISI</h4>
+              <p>Merancang topologi LAN/WAN, segmentasi VLAN, manajemen bandwidth MikroTik, hingga terminasi kabel UTP yang rapi dan minim gangguan.</p>
+            </div>
+            <div class="val-pillar">
+              <div class="p-num">02</div>
+              <h4>TROUBLESHOOTING TAKTIS</h4>
+              <p>Mendiagnosis kerusakan perangkat keras komputer serta konfigurasi sistem operasi Windows &amp; Linux secara cepat dan sistematis.</p>
+            </div>
+            <div class="val-pillar">
+              <div class="p-num">03</div>
+              <h4>EKSPLORASI WEB MODERN</h4>
+              <p>Membangun portofolio dan dokumentasi proyek berbasis HTML, CSS, JavaScript, serta publikasi daring via GitHub Pages.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 03. KEAHLIAN (AGENT ABILITIES: Q, E, C, X) -->
+        <div id="tab-skills" class="val-panel">
+          <div class="panel-head">
+            <span class="panel-code">// SECTION 03 — AGENT ABILITIES</span>
+            <h3>KEAHLIAN TEKNIS</h3>
+          </div>
+
+          <div class="abilities-grid">
+            <div class="ability-card">
+              <div class="ability-key">Q</div>
+              <div class="ability-body">
+                <div class="ability-top">
+                  <h4>JARINGAN KOMPUTER</h4>
+                  <span>BASIC ABILITY</span>
+                </div>
+                <p>Konfigurasi LAN/WAN, Subnetting IP, Routing &amp; Switching (VLAN, DHCP, Static Routing), serta Crimping Kabel UTP.</p>
+                <div class="ability-tags"><span>LAN/WAN</span><span>Subnetting</span><span>Routing &amp; Switching</span><span>Crimping UTP</span></div>
+              </div>
+            </div>
+
+            <div class="ability-card">
+              <div class="ability-key">E</div>
+              <div class="ability-body">
+                <div class="ability-top">
+                  <h4>SISTEM &amp; PERANGKAT KERAS</h4>
+                  <span>SIGNATURE ABILITY</span>
+                </div>
+                <p>Instalasi Sistem Operasi Windows &amp; Linux, perakitan unit PC, perawatan perangkat, serta troubleshooting hardware &amp; software.</p>
+                <div class="ability-tags"><span>Windows</span><span>Linux</span><span>Perakitan PC</span><span>Troubleshooting</span></div>
+              </div>
+            </div>
+
+            <div class="ability-card">
+              <div class="ability-key">C</div>
+              <div class="ability-body">
+                <div class="ability-top">
+                  <h4>TOOLS &amp; SIMULASI JARINGAN</h4>
+                  <span>TACTICAL UTILITY</span>
+                </div>
+                <p>Perancangan simulasi jaringan kantor di Cisco Packet Tracer, manajemen router MikroTik via Winbox, dan virtualisasi VirtualBox/VMware.</p>
+                <div class="ability-tags"><span>Cisco Packet Tracer</span><span>Winbox (MikroTik)</span><span>VirtualBox / VMware</span></div>
+              </div>
+            </div>
+
+            <div class="ability-card ultimate">
+              <div class="ability-key">X</div>
+              <div class="ability-body">
+                <div class="ability-top">
+                  <h4>PENGEMBANGAN WEB DASAR</h4>
+                  <span>ULTIMATE // DEPLOY</span>
+                </div>
+                <p>Membangun website profil dan dokumentasi proyek interaktif menggunakan HTML, CSS, JavaScript, dan GitHub Pages.</p>
+                <div class="ability-tags"><span>HTML5</span><span>CSS3</span><span>GitHub Pages</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 04. KONTAK (COMM-LINK) -->
+        <div id="tab-contact" class="val-panel">
+          <div class="panel-head">
+            <span class="panel-code">// SECTION 04 — TACTICAL COMM-LINK</span>
+            <h3>KONTAK &amp; MEDIA SOSIAL</h3>
+          </div>
+
+          <div class="val-contact-grid">
+            <a href="mailto:andreanpr27@gmail.com" class="val-contact-tile">
+              <span class="vc-tag">EMAIL // DIRECT</span>
+              <strong>andreanpr27@gmail.com</strong>
+            </a>
+
+            <a href="https://wa.me/6281232835660" target="_blank" rel="noopener" class="val-contact-tile">
+              <span class="vc-tag">WHATSAPP // MOBILE</span>
+              <strong>081232835660</strong>
+            </a>
+
+            <a href="https://github.com/andreanpr27" target="_blank" rel="noopener" class="val-contact-tile">
+              <span class="vc-tag">GITHUB // REPOSITORY</span>
+              <strong>github.com/andreanpr27</strong>
+            </a>
+
+            <a href="https://instagram.com/noctan_" target="_blank" rel="noopener" class="val-contact-tile">
+              <span class="vc-tag">INSTAGRAM // SOCIAL</span>
+              <strong>@noctan_</strong>
+            </a>
+
+            <div class="val-contact-tile" id="copy-discord" title="Klik untuk menyalin ID Discord">
+              <span class="vc-tag">DISCORD // KLIK SALIN</span>
+              <strong>Andriana21</strong>
+            </div>
+          </div>
+
+          <div id="copy-feedback" class="copy-feedback"></div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="val-footer">
+      <span>// ANDREANSYAH PUTERA RAIHAN — SMKN 1 BLITAR (XI TKJ)</span>
+      <span>VALORANT PROTOCOL // AGENT DOSSIER</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
